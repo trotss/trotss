@@ -1,6 +1,6 @@
 <!-- Profile README for Adrian Bernardo (trotss) -->
 
-<h1 align="center">Adrián Bernardo Barrero</h1>
+<h1 align="center">Adrián Bernardo</h1>
 
 <p align="center">
   <strong>Ingeniero en Telecomunicaciones | Data Science | Machine Learning</strong><br>
