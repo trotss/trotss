@@ -18,14 +18,14 @@
 </p>
 
 ---
-
+<!-- 
 <p align="center">
   <img src="public/vigo.png" alt="Mapa de Vigo" width="50%" />
   <img src="public/valladolid.png" alt="Mapa de Valladolid" width="48.5%" />
 </p>
 
 ---
-
+ -->
 ## Sobre mí
 
 Ingeniero de Telecomunicaciones especializado en ciencia de datos y aprendizaje automático. Ciclo completo ML: preparación de datos, ingeniería de características, modelado, evaluación y reporting, aplicado a series temporales y texto no estructurado. Autodidacta
